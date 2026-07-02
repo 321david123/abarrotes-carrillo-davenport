@@ -92,25 +92,30 @@
   /* ---------- Nav: transparent -> solid ---------- */
   var nav = document.getElementById("nav");
   function onScroll() {
+    if (!nav) { return; }
     if (window.scrollY > 40) { nav.classList.add("is-solid"); }
     else { nav.classList.remove("is-solid"); }
   }
-  onScroll();
-  window.addEventListener("scroll", onScroll, { passive: true });
+  if (nav) {
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+  }
 
   /* ---------- Mobile overlay ---------- */
   var toggle = document.getElementById("navToggle");
   var overlay = document.getElementById("overlay");
   var overlayClose = document.getElementById("overlayClose");
   function openOverlay() {
+    if (!overlay) { return; }
     overlay.classList.add("is-open");
-    toggle.setAttribute("aria-expanded", "true");
+    if (toggle) { toggle.setAttribute("aria-expanded", "true"); }
     if (lenis) { lenis.stop(); }
     document.body.style.overflow = "hidden";
   }
   function closeOverlay() {
+    if (!overlay) { return; }
     overlay.classList.remove("is-open");
-    toggle.setAttribute("aria-expanded", "false");
+    if (toggle) { toggle.setAttribute("aria-expanded", "false"); }
     if (lenis) { lenis.start(); }
     document.body.style.overflow = "";
   }
@@ -152,30 +157,57 @@
     });
   });
 
-  /* ---------- Highlight current day's hours ---------- */
+  /* ---------- Highlight today's row ONLY when actually open now ---------- */
   (function () {
-    var today = new Date().getDay(); // 0 = Sun
-    var cell = document.querySelector('#hours td[data-day="' + today + '"]');
+    if (!document.getElementById("hours")) { return; }
+    // open/close in minutes from midnight, mirroring the hours table:
+    // Mon-Sat 8:00 AM - 8:00 PM · Sun 8:00 AM - 6:00 PM.
+    // close > 1440 would mean past midnight (credited to the previous day's
+    // row); a closed day would be null (no highlight).
+    var HRS = {
+      0: { o: 480, c: 1080 },  // Sun 8:00 AM - 6:00 PM
+      1: { o: 480, c: 1200 },  // Mon 8:00 AM - 8:00 PM
+      2: { o: 480, c: 1200 },  // Tue 8:00 AM - 8:00 PM
+      3: { o: 480, c: 1200 },  // Wed 8:00 AM - 8:00 PM
+      4: { o: 480, c: 1200 },  // Thu 8:00 AM - 8:00 PM
+      5: { o: 480, c: 1200 },  // Fri 8:00 AM - 8:00 PM
+      6: { o: 480, c: 1200 }   // Sat 8:00 AM - 8:00 PM
+    };
+    var d = new Date();
+    var day = d.getDay();                      // 0 Sun .. 6 Sat, matches data-day
+    var now = d.getHours() * 60 + d.getMinutes();
+    var openDay = -1;
+    var t = HRS[day];
+    if (t && now >= t.o && now < Math.min(t.c, 1440)) { openDay = day; }
+    var yd = (day + 6) % 7;                    // yesterday's late shift past midnight
+    var yt = HRS[yd];
+    if (openDay < 0 && yt && yt.c > 1440 && now < yt.c - 1440) { openDay = yd; }
+    if (openDay < 0) { return; }               // closed right now -> no "Open now"
+    var cell = document.querySelector('#hours td[data-day="' + openDay + '"]');
     if (cell && cell.parentElement) { cell.parentElement.classList.add("is-now"); }
   })();
 
   /* ---------- Swiper: gallery ---------- */
   if (window.Swiper) {
-    new Swiper(".gallery__swiper", {
-      slidesPerView: "auto",
-      spaceBetween: 18,
-      grabCursor: true,
-      navigation: { prevEl: ".gallery__btn--prev", nextEl: ".gallery__btn--next" },
-      breakpoints: { 760: { spaceBetween: 28 } }
-    });
+    if (document.querySelector(".gallery__swiper")) {
+      new Swiper(".gallery__swiper", {
+        slidesPerView: "auto",
+        spaceBetween: 18,
+        grabCursor: true,
+        navigation: { prevEl: ".gallery__btn--prev", nextEl: ".gallery__btn--next" },
+        breakpoints: { 760: { spaceBetween: 28 } }
+      });
+    }
 
-    new Swiper(".reviews__swiper", {
-      slidesPerView: 1,
-      loop: true,
-      autoplay: { delay: 5200, disableOnInteraction: false },
-      pagination: { el: ".reviews__dots", clickable: true },
-      effect: "fade",
-      fadeEffect: { crossFade: true }
-    });
+    if (document.querySelector(".reviews__swiper")) {
+      new Swiper(".reviews__swiper", {
+        slidesPerView: 1,
+        loop: true,
+        autoplay: { delay: 5200, disableOnInteraction: false },
+        pagination: { el: ".reviews__dots", clickable: true },
+        effect: "fade",
+        fadeEffect: { crossFade: true }
+      });
+    }
   }
 })();

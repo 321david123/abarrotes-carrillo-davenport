@@ -115,6 +115,8 @@
         <a href="https://www.doordash.com/en/store/abarrotes-carrillo-davenport-29693896/" target="_blank" rel="noopener" class="btn btn--brick">Order Online</a>
       </div>
 
+      <button id="langToggle" class="lang-toggle" type="button" aria-label="Language / Idioma" title="English / Español"><span data-l="en">EN</span><span data-l="es">ES</span></button>
+
       <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="overlay">
         <span></span><span></span><span></span>
       </button>
@@ -143,14 +145,14 @@
     <!-- ============ HERO ============ -->
     <section class="hero" id="hero">
       <div class="hero__media" aria-hidden="true">
-        <img src="assets/album-8.jpg" alt="" class="hero__img" id="heroImg" decoding="async" width="960" height="614" />
+        <img src="assets/album-8.jpg" alt="" class="hero__img" id="heroImg" decoding="async" fetchpriority="high" width="960" height="614" />
         <div class="hero__scrim"></div>
       </div>
 
       <div class="hero__content">
         <p class="hero__eyebrow" data-reveal>Davenport, Iowa · Desde 2009</p>
         <h1 class="hero__title" data-reveal>Abarrotes <em>Carrillo</em></h1>
-        <p class="hero__sub" data-reveal>Carnicería, abarrotes y taquería — el sabor de México en Davenport.<br />A family market, a fresh butcher counter, and a kitchen that never stops.</p>
+        <p class="hero__sub" data-reveal data-i18n="0">Carnicería, abarrotes y taquería — el sabor de México en Davenport.<br />A family market, a fresh butcher counter, and a kitchen that never stops.</p>
         <div class="hero__cta" data-reveal>
           <a href="#menu" class="btn btn--marigold btn--lg">View the Menu</a>
           <a href="https://www.doordash.com/en/store/abarrotes-carrillo-davenport-29693896/" target="_blank" rel="noopener" class="btn btn--ghost-light btn--lg">Order Online</a>
@@ -168,16 +170,10 @@
       <div class="story__grid">
         <div class="story__text">
           <p class="kicker" data-reveal>Nuestra Historia · Our Story</p>
-          <h2 class="story__head" data-reveal>
+          <h2 class="story__head" data-reveal data-i18n="1">
             One family. <em>Three</em> traditions<br />under one roof.
           </h2>
-          <p data-reveal>
-            Founded in 2009 by <em>Adrián Carrillo</em>, Abarrotes Carrillo is three places in one:
-            a neighborhood <em>abarrotes</em> stocking the hard-to-find spices, dried chiles, herbs,
-            imported foods and Mexican candies you grew up with; a fresh <em>carnicería</em> butcher
-            counter and ceviche bar; and a taquería turning out tacos, burritos, tortas and weekend
-            specials inspired by the family's Mexican roots.
-          </p>
+          <p data-reveal data-i18n="2">Founded in 2009 by <em>Adrián Carrillo</em>, Abarrotes Carrillo is three places in one: a neighborhood <em>abarrotes</em> stocking the hard-to-find spices, dried chiles, herbs, imported foods and Mexican candies you grew up with; a fresh <em>carnicería</em> butcher counter and ceviche bar; and a taquería turning out tacos, burritos, tortas and weekend specials inspired by the family's Mexican roots.</p>
           <p data-reveal>
             In December 2021, a fire took the building. With the support of the neighborhood — and a
             full remodel led by Adrián's son <em>Miguel</em> — the family reopened their doors on
@@ -222,7 +218,7 @@
     <section class="sig" id="signatures">
       <div class="sig__intro">
         <p class="kicker" data-reveal>Lo Más Pedido · House Favorites</p>
-        <h2 class="section-head" data-reveal>The plates regulars<br />keep coming back for.</h2>
+        <h2 class="section-head" data-reveal data-i18n="3">The plates regulars<br />keep coming back for.</h2>
       </div>
 
       <!-- Row 1 — Ceviche -->
@@ -264,8 +260,7 @@
         <div class="sig__body">
           <span class="sig__index">03</span>
           <h3 class="sig__title" data-letters>Street Tacos</h3>
-          <p class="sig__desc">Doubled corn tortillas, cilantro and onion, done the right way — plus weekend-only
-            <em>cabeza</em> and <em>lengua</em> a regular called "super tender and flavorful." Carne asada tacos are a house favorite.</p>
+          <p class="sig__desc" data-i18n="4">Doubled corn tortillas, cilantro and onion, done the right way — plus weekend-only <em>cabeza</em> and <em>lengua</em> a regular called "super tender and flavorful." Carne asada tacos are a house favorite.</p>
           <span class="sig__price">Tacos from $1.50</span><br>
           <a href="#menu" class="link-underline">Pick your taco &rarr;</a>
         </div>
@@ -279,8 +274,7 @@
         <div class="sig__body">
           <span class="sig__index">04</span>
           <h3 class="sig__title" data-letters>Huaraches &amp; Menudo</h3>
-          <p class="sig__desc">Hand-pressed masa huaraches with cheese, cilantro, onion and guacamole — and on
-            weekends, a steaming bowl of traditional <em>menudo</em> to share. Comfort food, made the way the family makes it at home.</p>
+          <p class="sig__desc" data-i18n="5">Hand-pressed masa huaraches with cheese, cilantro, onion and guacamole — and on weekends, a steaming bowl of traditional <em>menudo</em> to share. Comfort food, made the way the family makes it at home.</p>
           <span class="sig__price">Huarache $7.00 · Menudo $8.00<span class="sig__tag">Weekends</span></span><br>
           <a href="#menu" class="link-underline">View the full menu &rarr;</a>
         </div>
@@ -503,7 +497,7 @@
     <section class="reviews" id="reviews">
       <div class="reviews__head">
         <p class="kicker kicker--on-dark" data-reveal>Lo Que Dicen · Word of Mouth</p>
-        <h2 class="section-head section-head--light" data-reveal>The neighborhood<br />keeps talking.</h2>
+        <h2 class="section-head section-head--light" data-reveal data-i18n="6">The neighborhood<br />keeps talking.</h2>
         <p class="reviews__rating" data-reveal>★★★★★ &nbsp;4.6 on Google · 1,201 reviews · 4.9 on Facebook</p>
       </div>
 
@@ -539,7 +533,7 @@
       <div class="visit__grid">
         <div class="visit__info">
           <p class="kicker" data-reveal>Visítanos · Visit Us</p>
-          <h2 class="section-head" data-reveal>Come by the<br />corner store.</h2>
+          <h2 class="section-head" data-reveal data-i18n="7">Come by the<br />corner store.</h2>
 
           <div class="visit__block" data-reveal>
             <h3>Address · Dirección</h3>
@@ -592,7 +586,7 @@
           <span class="footer__mark"><span>C</span></span>
           <span class="footer__name">Abarrotes Carrillo</span>
         </div>
-        <p class="footer__tag">Carnicería, abarrotes y taquería.<br />Family-owned in Davenport, Iowa.</p>
+        <p class="footer__tag" data-i18n="8">Carnicería, abarrotes y taquería.<br />Family-owned in Davenport, Iowa.</p>
       </div>
 
       <div class="footer__col">
@@ -640,5 +634,96 @@
 
   <!-- Visibility failsafe -->
   <script>setTimeout(function(){document.querySelectorAll(".reveal,[data-reveal]").forEach(function(e){e.classList.add("is-visible")});document.querySelectorAll("[data-hero-line],.hero__line,.hero__title .line>span").forEach(function(e){e.style.opacity="1";e.style.transform="none";e.style.visibility="visible"})},2200);</script>
+
+  <!-- ===== EN/ES language toggle ===== -->
+  <style id="i18n-style">
+    .lang-toggle{display:inline-flex;align-items:center;border:1.4px solid currentColor;border-radius:999px;overflow:hidden;background:transparent;cursor:pointer;padding:0;margin:0 .55rem 0 0;font-family:inherit;vertical-align:middle;opacity:.82;-webkit-tap-highlight-color:transparent;flex:0 0 auto}
+    .lang-toggle:hover{opacity:1}
+    .lang-toggle span{display:block;padding:.36em .56em;font-size:.68rem;font-weight:800;letter-spacing:.04em;color:currentColor;line-height:1;transition:background .15s,color .15s}
+    .lang-toggle span.on{background:#B02118;color:#fff}
+    @media(max-width:600px){ .lang-toggle{margin-right:.5rem} .lang-toggle span{padding:.34em .48em;font-size:.66rem} }
+    html[lang="es"] .hours tr.is-now td::after{ content:" \00b7  Abierto ahora" !important; }
+  </style>
+  <script id="i18n-script">
+
+  (function(){
+    var TEXT = {"Story": "Historia", "Favorites": "Favoritos", "Menu": "Menú", "Gallery": "Galería", "Visit": "Visítanos", "Order Online": "Ordena en línea", "Call (563) 323-0195": "Llama al (563) 323-0195", "View the Menu": "Ver el Menú", "Scroll": "Desliza", "Nuestra Historia · Our Story": "Nuestra Historia", "In December 2021, a fire took the building. With the support of the neighborhood — and a full remodel led by Adrián's son Miguel — the family reopened their doors on July 8, 2022, prouder than ever.": "En diciembre de 2021, un incendio acabó con el edificio. Con el apoyo del barrio — y una remodelación completa dirigida por Miguel, hijo de Adrián — la familia reabrió sus puertas el 8 de julio de 2022, más orgullosa que nunca.", "— Adrián Carrillo, Owner": "— Adrián Carrillo, Propietario", "See what people order →": "Mira lo que más pide la gente →", "903 W 3rd St — the corner store that rebuilt from the fire": "903 W 3rd St — la tienda de la esquina que renació del incendio", "Google rating": "Calificación en Google", "Google reviews": "Reseñas en Google", "Family-owned": "Negocio familiar", "3 in 1": "3 en 1", "Market · Butcher · Taquería": "Mercado · Carnicería · Taquería", "Lo Más Pedido · House Favorites": "Lo Más Pedido", "Fresh shrimp or fish ceviche from the carnicería counter, piled on a crisp tostada with avocado, pico and a squeeze of lime. A weekend staple — bright, cold and citrus-forward.": "Ceviche fresco de camarón o pescado del mostrador de la carnicería, servido sobre una tostada crujiente con aguacate, pico de gallo y un toque de limón. Un clásico del fin de semana — fresco, frío y con mucho limón.", "Shrimp $3.75 · Fish $3.50": "Camarón $3.75 · Pescado $3.50", "Weekends": "Fines de semana", "See the weekend menu →": "Ver el menú de fin de semana →", "The one reviewers warn each other about — an enormous flour tortilla packed with rice, beans, your meat, guacamole, sour cream and cheese. Served in foil with a charred jalapeño. \"The servings are very large,\" and that's the point.": "Del que la gente se avisa en las reseñas — una enorme tortilla de harina repleta de arroz, frijoles, tu carne, guacamole, crema y queso. Servido en aluminio con un jalapeño tatemado. \"The servings are very large\" — y esa es la idea.", "Burrito from $8.00": "Burrito desde $8.00", "Build yours on the menu →": "Arma el tuyo en el menú →", "Tacos from $1.50": "Tacos desde $1.50", "Pick your taco →": "Elige tu taco →", "View the full menu →": "Ver el menú completo →", "Real Prices · Precios Reales": "Precios Reales", "The Menu": "El Menú", "Everyday taquería favorites plus weekend-only specials from the carnicería. Free chips & salsa with your order. Prices may vary slightly on delivery apps.": "Los favoritos de taquería de todos los días, más especiales de la carnicería solo en fines de semana. Totopos y salsa gratis con tu orden. Los precios pueden variar un poco en las apps de entrega.", "Everyday": "Diario", "Weekends Only": "Solo Fines de Semana", "The Market": "El Mercado", "Your meat, cilantro and onion on a corn tortilla.": "Tu carne, cilantro y cebolla en tortilla de maíz.", "American Taco": "Taco Americano", "Lettuce, tomato and cheese.": "Lechuga, jitomate y queso.", "Lettuce, cilantro, onion and goat cheese.": "Lechuga, cilantro, cebolla y queso de cabra.", "Hand-pressed masa with cheese, cilantro, onion and guacamole.": "Masa hecha a mano con queso, cilantro, cebolla y guacamole.", "Lettuce, tomato, cilantro, onion, guacamole and sour cream.": "Lechuga, jitomate, cilantro, cebolla, guacamole y crema.", "Rice, beans, lettuce, tomato, cilantro, onion, guacamole, sour cream and cheese.": "Arroz, frijoles, lechuga, jitomate, cilantro, cebolla, guacamole, crema y queso.", "Skirt steak with rice, beans and salad.": "Arrachera con arroz, frijoles y ensalada.", "Free chips & salsa with every order · Bilingual / Spanish-speaking staff": "Totopos y salsa gratis con cada orden · Personal bilingüe / se habla español", "From the Carnicería": "De la Carnicería", "Shrimp Ceviche Tostada": "Tostada de Ceviche de Camarón", "Fresh shrimp ceviche with avocado, pico and lime on a crisp tostada.": "Ceviche fresco de camarón con aguacate, pico de gallo y limón en una tostada crujiente.", "Fish Ceviche Tostada": "Tostada de Ceviche de Pescado", "Fresh fish ceviche, bright and citrus-forward.": "Ceviche fresco de pescado, ligero y con mucho limón.", "Traditional beef tripe soup — the weekend cure.": "Caldo tradicional de pancita de res — el remedio del fin de semana.", "Lengua Taco": "Taco de Lengua", "Tender beef tongue, cilantro and onion.": "Lengua de res suavecita, cilantro y cebolla.", "Cabeza Taco": "Taco de Cabeza", "Slow-cooked beef cheek — \"super tender and flavorful.\"": "Cachete de res cocido a fuego lento — \"super tender and flavorful\".", "Weekend specials served Saturday & Sunday while they last.": "Los especiales de fin de semana se sirven sábado y domingo hasta agotarse.", "Wknd": "FDS", "Available weekends only — get there early.": "Disponible solo los fines de semana — llega temprano.", "Fresh Cuts of Meat": "Cortes Frescos de Carne", "By the lb": "Por libra", "Full-service butcher counter — fresh cuts prepared to order. Ask the carnicero.": "Mostrador de carnicería de servicio completo — cortes frescos preparados al momento. Pregúntale al carnicero.", "Fresh Ceviche & Seafood": "Ceviche Fresco y Mariscos", "Daily": "Diario", "House-made shrimp and fish ceviche from the counter.": "Ceviche de camarón y pescado hecho en casa, directo del mostrador.", "Homemade Tortillas & Salsa": "Tortillas y Salsa Hechas en Casa", "In store": "En tienda", "Fresh tortillas and salsas to take home.": "Tortillas frescas y salsas para llevar a casa.", "Spices, Chiles & Herbs": "Especias, Chiles y Hierbas", "Grocery": "Abarrotes", "Hard-to-find dried chiles, spices and herbs for cooking at home.": "Chiles secos, especias y hierbas difíciles de encontrar para cocinar en casa.", "Imported Foods & Candy": "Productos Importados y Dulces", "Mexican pantry staples, drinks and the dulces you grew up with.": "Básicos de la despensa mexicana, bebidas y los dulces con los que creciste.", "Cold horchata and aguas frescas to go with your tacos.": "Horchata fría y aguas frescas para acompañar tus tacos.", "SNAP / EBT accepted at the market.": "Aceptamos SNAP / EBT en el mercado.", "Order on DoorDash": "Ordena en DoorDash", "En la Cocina · The Gallery": "En la Cocina", "A look inside the store.": "Un vistazo dentro de la tienda.", "Todo en Un Lugar · All in One": "Todo en Un Lugar", "More than a taquería.": "Más que una taquería.", "Fresh Carnicería": "Carnicería Fresca", "A full butcher counter with fresh cuts prepared to order.": "Un mostrador completo de carnicería con cortes frescos preparados al momento.", "Mexican Grocery": "Abarrotes Mexicanos", "Imported foods, dried chiles, spices, herbs and dulces.": "Productos importados, chiles secos, especias, hierbas y dulces.", "Fresh Ceviche": "Ceviche Fresco", "Taquería Kitchen": "Cocina de Taquería", "Tacos, burritos, tortas and weekend menudo, made to order.": "Tacos, burritos, tortas y menudo de fin de semana, hechos al momento.", "Takeout & Delivery": "Para Llevar y a Domicilio", "Order on DoorDash, Uber Eats or Grubhub — or dine in.": "Ordena por DoorDash, Uber Eats o Grubhub — o come aquí.", "Downtown Davenport": "Centro de Davenport", "903 W 3rd St — free parking and wheelchair accessible.": "903 W 3rd St — estacionamiento gratis y accesible en silla de ruedas.", "Lo Que Dicen · Word of Mouth": "Lo Que Dicen", "★★★★★ 4.6 on Google · 1,201 reviews · 4.9 on Facebook": "★★★★★ 4.6 en Google · 1,201 reseñas · 4.9 en Facebook", "Verified guest": "Cliente verificado", "· Jan 2025": "· Ene 2025", "Visítanos · Visit Us": "Visítanos", "Address · Dirección": "Dirección", "Call · Llámanos": "Llámanos", "Hours · Horario": "Horario", "Monday": "Lunes", "Tuesday": "Martes", "Wednesday": "Miércoles", "Thursday": "Jueves", "Friday": "Viernes", "Saturday": "Sábado", "Sunday": "Domingo", "Get Directions": "Cómo llegar", "Explore": "Explora", "Our Story": "Nuestra Historia", "Order & Connect": "Ordena y Conéctate", "© 2026 Abarrotes Carrillo. All Rights Reserved.": "© 2026 Abarrotes Carrillo. Todos los derechos reservados.", "Call": "Llamar", "Map": "Mapa", "Order": "Ordenar"};
+    var ATTR = {"Abarrotes Carrillo home": "Inicio de Abarrotes Carrillo", "Primary": "Principal", "Open menu": "Abrir menú", "Close menu": "Cerrar menú", "Menu": "Menú", "Mobile": "Móvil", "Scroll down": "Bajar", "Menu sections": "Secciones del menú", "Previous": "Anterior", "Next": "Siguiente", "What we offer": "Lo que ofrecemos", "5 out of 5 stars": "5 de 5 estrellas", "4 out of 5 stars": "4 de 5 estrellas", "Quick actions": "Acciones rápidas", "Map to Abarrotes Carrillo, 903 W 3rd St, Davenport, IA": "Mapa a Abarrotes Carrillo, 903 W 3rd St, Davenport, IA", "The Abarrotes Carrillo storefront in Davenport — a Supermercado, Carnicería y Taquería sign and the OPEN light glowing": "La fachada de Abarrotes Carrillo en Davenport — el letrero de Supermercado, Carnicería y Taquería con la luz de OPEN encendida", "Two fresh ceviche tostadas topped with shrimp, fish, pico de gallo and sliced avocado, with a wedge of lime": "Dos tostadas de ceviche fresco con camarón, pescado, pico de gallo y aguacate rebanado, con una rodaja de limón", "A foil-wrapped MEGA burrito served with a roasted jalapeño and lime": "Un MEGA burrito envuelto en aluminio, servido con un jalapeño asado y limón", "Street tacos on doubled corn tortillas topped with cilantro and white onion": "Tacos callejeros en tortillas de maíz dobles con cilantro y cebolla blanca", "A huarache topped with meat, lettuce, crumbled queso fresco and crema, served with a side soup": "Un huarache con carne, lechuga, queso fresco desmoronado y crema, servido con un caldito", "Fresh ceviche tostadas with shrimp, fish and avocado": "Tostadas de ceviche fresco con camarón, pescado y aguacate", "Tacos topped with queso fresco, cilantro and a roasted chile, with chips and salsa": "Tacos con queso fresco, cilantro y un chile asado, con totopos y salsa", "A foil-wrapped MEGA burrito with a roasted jalapeño": "Un MEGA burrito envuelto en aluminio con un jalapeño asado", "Enchiladas plate with rice, refried beans, queso fresco and an Indio beer": "Plato de enchiladas con arroz, frijoles refritos, queso fresco y una cerveza Indio", "Street tacos with cilantro and onion in a takeout container": "Tacos callejeros con cilantro y cebolla en un contenedor para llevar", "A huarache topped with meat, queso fresco and crema with a side soup": "Un huarache con carne, queso fresco y crema, con un caldito", "A happy customer enjoying a quesadilla at the table inside Abarrotes Carrillo": "Un cliente feliz disfrutando una quesadilla en la mesa dentro de Abarrotes Carrillo", "The Abarrotes Carrillo storefront and Carnicería y Taquería sign": "La fachada de Abarrotes Carrillo y el letrero de Carnicería y Taquería"};
+    var HTML = {"0": "Carnicería, abarrotes y taquería — el sabor de México en Davenport.<br />Un mercado familiar, un mostrador de carnicería fresca y una cocina que nunca para.", "1": "Una familia. <em>Tres</em> tradiciones<br />bajo un mismo techo.", "2": "Fundado en 2009 por <em>Adrián Carrillo</em>, Abarrotes Carrillo es tres lugares en uno: unos <em>abarrotes</em> de barrio con las especias, chiles secos, hierbas, productos importados y dulces mexicanos difíciles de encontrar con los que creciste; un mostrador de <em>carnicería</em> fresca con barra de ceviche; y una taquería que prepara tacos, burritos, tortas y especiales de fin de semana inspirados en las raíces mexicanas de la familia.", "3": "Los platillos por los que<br />los clientes siempre regresan.", "4": "Tortillas de maíz dobles, cilantro y cebolla, como debe ser — más <em>cabeza</em> y <em>lengua</em> solo los fines de semana, que un cliente describió como \"super tender and flavorful\". Los tacos de carne asada son los favoritos de la casa.", "5": "Huaraches de masa hechos a mano con queso, cilantro, cebolla y guacamole — y los fines de semana, un plato humeante de <em>menudo</em> tradicional para compartir. Comida que reconforta, hecha como la prepara la familia en casa.", "6": "El barrio<br />sigue hablando.", "7": "Pásate por la<br />tienda de la esquina.", "8": "Carnicería, abarrotes y taquería.<br />Negocio familiar en Davenport, Iowa."};
+    var KEY = "abarrotes_lang";
+    function dec(s){ try{ var e=document.createElement('textarea'); e.innerHTML=s; return e.value; }catch(_){ return String(s); } }
+    function norm(s){ return dec(String(s)).replace(/\s+/g,' ').trim(); }
+    var T={}, A={};
+    for(var k in TEXT){ if(TEXT.hasOwnProperty(k)){ var kk=norm(k); if(kk) T[kk]=TEXT[k]; } }
+    for(var k2 in ATTR){ if(ATTR.hasOwnProperty(k2)){ var na=norm(k2); if(na) A[na]=ATTR[k2]; } }
+    var lang='en';
+    try{
+      var up=new URLSearchParams(location.search).get('lang');
+      if(up==='es'||up==='en'){ lang=up; localStorage.setItem(KEY,up); }
+      else if(localStorage.getItem(KEY)==='es'){ lang='es'; }
+    }catch(_){ try{ if(localStorage.getItem(KEY)==='es') lang='es'; }catch(e){} }
+    var SKIP={SCRIPT:1,STYLE:1,NOSCRIPT:1,TEXTAREA:1,CODE:1};
+    var tnodes=[], anodes=[], hnodes=[];
+    var seen=(window.WeakSet)?new WeakSet():null;
+    var seenH=(window.WeakSet)?new WeakSet():null;
+    function nkey(v){ return v.replace(/\s+/g,' ').trim(); }
+    function scan(root){
+      if(!root||root.nodeType!==1) return;
+      var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null,false), n;
+      while(n=w.nextNode()){
+        var v=n.nodeValue; if(!v) continue; var key=nkey(v); if(!key) continue;
+        var p=n.parentNode; if(!p||SKIP[p.nodeName]) continue;
+        if(!T.hasOwnProperty(key)) continue;
+        if(seen){ if(seen.has(n)) continue; seen.add(n); }
+        tnodes.push({node:n,en:v,key:key});
+      }
+      var names=['placeholder','aria-label','title','alt'];
+      var els=root.querySelectorAll('[placeholder],[aria-label],[title],[alt]');
+      for(var i=0;i<els.length;i++){ var el=els[i];
+        for(var a=0;a<names.length;a++){ var nm=names[a]; if(!el.hasAttribute(nm)) continue;
+          var val=el.getAttribute(nm); var vk=val?nkey(val):''; if(!vk||!A.hasOwnProperty(vk)) continue;
+          anodes.push({el:el,attr:nm,en:val,key:vk});
+        }
+      }
+      var hs=root.querySelectorAll('[data-i18n]');
+      for(var h=0;h<hs.length;h++){ var he=hs[h];
+        if(seenH){ if(seenH.has(he)) continue; seenH.add(he); }
+        var id=he.getAttribute('data-i18n');
+        if(HTML.hasOwnProperty(id)) hnodes.push({el:he,en:he.innerHTML,k:id});
+      }
+    }
+    function repl(orig,es){ var m=orig.match(/^(\s*)([\s\S]*?)(\s*)$/); return m[1]+es+m[3]; }
+    function apply(){
+      for(var i=0;i<tnodes.length;i++){ var o=tnodes[i];
+        o.node.nodeValue=(lang==='es'&&T[o.key]!=null)?repl(o.en,T[o.key]):o.en; }
+      for(var j=0;j<anodes.length;j++){ var e=anodes[j];
+        e.el.setAttribute(e.attr,(lang==='es'&&A[e.key]!=null)?A[e.key]:e.en); }
+      for(var g=0;g<hnodes.length;g++){ var hn=hnodes[g];
+        var want=(lang==='es'&&HTML[hn.k]!=null)?HTML[hn.k]:hn.en;
+        if(hn.el.innerHTML!==want) hn.el.innerHTML=want; }
+      try{ document.documentElement.setAttribute('lang',lang); }catch(_){}
+      var b=document.getElementById('langToggle');
+      if(b){ var ss=b.querySelectorAll('[data-l]'); for(var q=0;q<ss.length;q++){ ss[q].classList.toggle('on',ss[q].getAttribute('data-l')===lang); } }
+    }
+    function setLang(l){ lang=(l==='es')?'es':'en'; try{localStorage.setItem(KEY,lang);}catch(_){}; apply(); }
+    function init(){
+      scan(document.body); apply();
+      var btn=document.getElementById('langToggle');
+      if(btn){ btn.addEventListener('click',function(ev){
+        var el=ev.target; while(el&&el!==btn&&!(el.getAttribute&&el.getAttribute('data-l'))) el=el.parentNode;
+        var l=(el&&el.getAttribute)?el.getAttribute('data-l'):null;
+        setLang(l?l:(lang==='es'?'en':'es'));
+      }); }
+      if(window.MutationObserver){
+        var pending=false;
+        var mo=new MutationObserver(function(){ if(pending) return; pending=true;
+          setTimeout(function(){ pending=false; var b0=tnodes.length+anodes.length+hnodes.length; scan(document.body); if(tnodes.length+anodes.length+hnodes.length!==b0) apply(); },160); });
+        mo.observe(document.body,{childList:true,subtree:true});
+      } else { setTimeout(function(){ scan(document.body); apply(); },1200); setTimeout(function(){ scan(document.body); apply(); },3000); }
+    }
+    if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+  })();
+
+  </script>
 </body>
 </html>
